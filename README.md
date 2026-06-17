@@ -1,5 +1,3 @@
-Siap, sori bikin bingung sebelumnya! Ini konten utuh `README.md` dalam satu kotak kode. Kamu tinggal arahkan kursor ke pojok kanan atas kotak ini, klik **Copy**, lalu langsung *paste* mentah-mentah ke file `README.md` kamu di VS Code.
-
 ```markdown
 # Modular ETL Data Pipeline with Automated Testing
 
