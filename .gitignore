@@ -1,0 +1,15 @@
+# Abaikan file API asli yang rahasia
+google-sheets-api.json
+
+# Abaikan folder cache testing dan file coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Abaikan hasil scraping lokal biar repo ringan
+products.csv
+
+# Abaikan cache internal Python
+__pycache__/
+*.pyc
+.env
